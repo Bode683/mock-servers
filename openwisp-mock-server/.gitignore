@@ -1,0 +1,28 @@
+# Docker
+.env
+docker-compose.override.yml
+
+# Logs
+*.log
+logs/
+
+# OS Files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Temporary files
+*.tmp
+temp/
+tmp/
+
+# WireMock runtime data (optional - uncomment if you don't want to commit these)
+# __files/wiremock-*.json
+# mappings/wiremock-*.json

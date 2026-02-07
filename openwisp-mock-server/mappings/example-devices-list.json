@@ -1,0 +1,42 @@
+{
+  "request": {
+    "method": "GET",
+    "urlPathPattern": "/api/v1/controller/device/.*"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "jsonBody": {
+      "count": 2,
+      "next": null,
+      "previous": null,
+      "results": [
+        {
+          "id": "{{randomValue type='UUID'}}",
+          "name": "Device-{{randomValue type='NUMERIC' length=3}}",
+          "mac_address": "00:11:22:33:44:55",
+          "key": "{{randomValue type='UUID'}}",
+          "model": "TP-Link",
+          "os": "OpenWrt",
+          "system": "ath79",
+          "created": "{{now format='yyyy-MM-dd'}}T{{now format='HH:mm:ss'}}Z",
+          "modified": "{{now format='yyyy-MM-dd'}}T{{now format='HH:mm:ss'}}Z"
+        },
+        {
+          "id": "{{randomValue type='UUID'}}",
+          "name": "Device-{{randomValue type='NUMERIC' length=3}}",
+          "mac_address": "AA:BB:CC:DD:EE:FF",
+          "key": "{{randomValue type='UUID'}}",
+          "model": "Raspberry Pi",
+          "os": "OpenWrt",
+          "system": "bcm2708",
+          "created": "{{now format='yyyy-MM-dd'}}T{{now format='HH:mm:ss'}}Z",
+          "modified": "{{now format='yyyy-MM-dd'}}T{{now format='HH:mm:ss'}}Z"
+        }
+      ]
+    },
+    "transformers": ["response-template"]
+  }
+}

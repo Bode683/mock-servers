@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  wiremock:
+    image: wiremock/wiremock:3.10.0
+    container_name: openwisp-wiremock
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./mappings:/home/wiremock/mappings
+      - ./__files:/home/wiremock/__files
+      - ./schemas:/home/wiremock/schemas
+    command:
+      - --global-response-templating
+      - --verbose
+    restart: unless-stopped
+    networks:
+      - wiremock-network
+
+networks:
+  wiremock-network:
+    driver: bridge

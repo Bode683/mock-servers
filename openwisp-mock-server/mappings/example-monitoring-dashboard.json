@@ -1,0 +1,21 @@
+{
+  "request": {
+    "method": "GET",
+    "urlPathPattern": "/api/v1/monitoring/dashboard/.*"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "jsonBody": {
+      "data": {
+        "critical_devices": 0,
+        "ok_devices": 5,
+        "problem_devices": 2,
+        "unknown_devices": 1
+      }
+    },
+    "transformers": ["response-template"]
+  }
+}

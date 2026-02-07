@@ -1,0 +1,23 @@
+version: '3.8'
+
+services:
+  mockserver:
+    image: mockserver/mockserver:5.15.0
+    container_name: openwisp-mockserver
+    ports:
+      - "1080:1080"
+    command: -serverPort 1080 -logLevel INFO
+    environment:
+      MOCKSERVER_PROPERTY_FILE: /config/mockserver.properties
+      MOCKSERVER_WATCH_INITIALIZATION_JSON: "true"
+      MOCKSERVER_INITIALIZATION_JSON_PATH: /config/initializerJson.json
+    volumes:
+      - ./config:/config:ro
+      - ./expectations:/expectations
+    restart: unless-stopped
+    networks:
+      - mockserver-network
+
+networks:
+  mockserver-network:
+    driver: bridge

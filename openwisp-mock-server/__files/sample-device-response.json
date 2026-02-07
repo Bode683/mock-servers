@@ -1,0 +1,17 @@
+{
+  "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+  "name": "Sample Device",
+  "organization": "default",
+  "mac_address": "00:11:22:33:44:55",
+  "key": "device-key-12345",
+  "model": "TP-Link WDR4300",
+  "os": "OpenWrt 21.02",
+  "system": "ath79",
+  "notes": "This is a sample device response",
+  "created": "2026-02-07T00:00:00Z",
+  "modified": "2026-02-07T00:00:00Z",
+  "config": {
+    "status": "applied",
+    "backend": "netjsonconfig.OpenWrt"
+  }
+}

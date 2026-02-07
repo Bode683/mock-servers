@@ -1,0 +1,16 @@
+{
+  "priority": 10,
+  "request": {
+    "method": "ANY",
+    "urlPattern": ".*"
+  },
+  "response": {
+    "status": 404,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "jsonBody": {
+      "detail": "Not found. Add a mapping in the 'mappings' directory for this endpoint."
+    }
+  }
+}

@@ -1,0 +1,28 @@
+# Docker
+.env
+docker-compose.override.yml
+
+# MockServer Logs
+mockserver*.log
+*.log
+logs/
+
+# OS Files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Temporary files
+*.tmp
+temp/
+tmp/
+
+# MockServer persistence (optional - uncomment to ignore)
+# mockserver_persisted_expectations.json
