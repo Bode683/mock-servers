@@ -1,0 +1,1308 @@
+{
+ "uuid": "5f8a3b1c-9d2e-4f7a-8b0c-3e5d7f9a1b2c",
+ "lastMigration": 33,
+ "name": "OpenWISP API Mock",
+ "endpointPrefix": "api/v1",
+ "latency": 0,
+ "port": 4011,
+ "hostname": "",
+ "folders": [],
+ "routes": [
+  {
+   "uuid": "0ead0683-19f6-4143-9f25-8addba1338e7",
+   "type": "http",
+   "documentation": "Orders list \u2014 paginated envelope wrapping the ord1 CRUD bucket",
+   "method": "get",
+   "endpoint": "subscriptions/orders",
+   "responses": [
+    {
+     "uuid": "d0887b47-4e4f-4c70-821d-9f637a485f94",
+     "body": "{\"results\":{{data 'ord1'}},\"count\":{{data 'ord1' 'length'}},\"next\":null,\"previous\":null}",
+     "latency": 0,
+     "statusCode": 200,
+     "label": "ord1 paginated list",
+     "headers": [
+      {
+       "key": "Content-Type",
+       "value": "application/json"
+      }
+     ],
+     "bodyType": "INLINE",
+     "filePath": "",
+     "databucketID": "",
+     "sendFileAsBody": false,
+     "rules": [],
+     "rulesOperator": "OR",
+     "disableTemplating": false,
+     "fallbackTo404": false,
+     "default": true,
+     "crudKey": "id",
+     "callbacks": []
+    }
+   ],
+   "responseMode": null,
+   "streamingMode": null,
+   "streamingInterval": 0
+  },
+  {
+   "uuid": "b02af532-8825-4e03-9782-ad29f587dbae",
+   "type": "crud",
+   "documentation": "Orders CRUD \u2014 ord1 bucket (portal will POST; admin reads)",
+   "method": "",
+   "endpoint": "subscriptions/orders",
+   "responses": [
+    {
+     "uuid": "81604ef3-b5eb-4e07-a5d9-92a4bc180aac",
+     "body": "",
+     "latency": 0,
+     "statusCode": 200,
+     "label": "ord1 data bucket",
+     "headers": [],
+     "bodyType": "DATABUCKET",
+     "filePath": "",
+     "databucketID": "ord1",
+     "sendFileAsBody": false,
+     "rules": [],
+     "rulesOperator": "OR",
+     "disableTemplating": false,
+     "fallbackTo404": false,
+     "default": true,
+     "crudKey": "id",
+     "callbacks": []
+    }
+   ],
+   "responseMode": null,
+   "streamingMode": null,
+   "streamingInterval": 0
+  },
+  {
+   "uuid": "d4e3d8ed-d37d-4932-9122-cf4105f464c1",
+   "type": "http",
+   "documentation": "Payment providers public view \u2014 enabled only (for captive portal)",
+   "method": "get",
+   "endpoint": "subscriptions/payment-providers/public",
+   "responses": [
+    {
+     "uuid": "c4fe5993-913a-4839-bd56-0b934eef9fc9",
+     "body": "{\"results\":{{data 'pay1'}},\"count\":{{data 'pay1' 'length'}},\"next\":null,\"previous\":null}",
+     "latency": 0,
+     "statusCode": 200,
+     "label": "pay1 public list (enabled filter client-side)",
+     "headers": [
+      {
+       "key": "Content-Type",
+       "value": "application/json"
+      }
+     ],
+     "bodyType": "INLINE",
+     "filePath": "",
+     "databucketID": "",
+     "sendFileAsBody": false,
+     "rules": [],
+     "rulesOperator": "OR",
+     "disableTemplating": false,
+     "fallbackTo404": false,
+     "default": true,
+     "crudKey": "id",
+     "callbacks": []
+    }
+   ],
+   "responseMode": null,
+   "streamingMode": null,
+   "streamingInterval": 0
+  },
+  {
+   "uuid": "f71932d2-a70e-4ba8-8614-9ad5777bf16c",
+   "type": "http",
+   "documentation": "Payment providers admin list \u2014 paginated envelope",
+   "method": "get",
+   "endpoint": "subscriptions/payment-providers",
+   "responses": [
+    {
+     "uuid": "9b2d9487-8693-434e-b760-6af3092d7fd0",
+     "body": "{\"results\":{{data 'pay1'}},\"count\":{{data 'pay1' 'length'}},\"next\":null,\"previous\":null}",
+     "latency": 0,
+     "statusCode": 200,
+     "label": "pay1 paginated list",
+     "headers": [
+      {
+       "key": "Content-Type",
+       "value": "application/json"
+      }
+     ],
+     "bodyType": "INLINE",
+     "filePath": "",
+     "databucketID": "",
+     "sendFileAsBody": false,
+     "rules": [],
+     "rulesOperator": "OR",
+     "disableTemplating": false,
+     "fallbackTo404": false,
+     "default": true,
+     "crudKey": "id",
+     "callbacks": []
+    }
+   ],
+   "responseMode": null,
+   "streamingMode": null,
+   "streamingInterval": 0
+  },
+  {
+   "uuid": "c1583f28-2b77-4e8c-bd7d-7b6b5d87fc89",
+   "type": "crud",
+   "documentation": "Payment providers CRUD \u2014 pay1 bucket",
+   "method": "",
+   "endpoint": "subscriptions/payment-providers",
+   "responses": [
+    {
+     "uuid": "a324f76c-4678-42ad-9989-df1e64568f9e",
+     "body": "",
+     "latency": 0,
+     "statusCode": 200,
+     "label": "pay1 data bucket",
+     "headers": [],
+     "bodyType": "DATABUCKET",
+     "filePath": "",
+     "databucketID": "pay1",
+     "sendFileAsBody": false,
+     "rules": [],
+     "rulesOperator": "OR",
+     "disableTemplating": false,
+     "fallbackTo404": false,
+     "default": true,
+     "crudKey": "id",
+     "callbacks": []
+    }
+   ],
+   "responseMode": null,
+   "streamingMode": null,
+   "streamingInterval": 0
+  },
+  {
+   "uuid": "b8162b78-ba27-4be8-b732-08c5cb0315bd",
+   "type": "http",
+   "documentation": "Plans public view \u2014 active plans only, no admin fields (for captive portal)",
+   "method": "get",
+   "endpoint": "subscriptions/plans/public",
+   "responses": [
+    {
+     "uuid": "b46e34d8-22e2-4106-b97e-fa56d6d567e3",
+     "body": "{\"results\":{{data 'plan1'}},\"count\":{{data 'plan1' 'length'}},\"next\":null,\"previous\":null}",
+     "latency": 0,
+     "statusCode": 200,
+     "label": "plan1 public list (active only \u2014 filtering done client-side for simplicity)",
+     "headers": [
+      {
+       "key": "Content-Type",
+       "value": "application/json"
+      }
+     ],
+     "bodyType": "INLINE",
+     "filePath": "",
+     "databucketID": "",
+     "sendFileAsBody": false,
+     "rules": [],
+     "rulesOperator": "OR",
+     "disableTemplating": false,
+     "fallbackTo404": false,
+     "default": true,
+     "crudKey": "id",
+     "callbacks": []
+    }
+   ],
+   "responseMode": null,
+   "streamingMode": null,
+   "streamingInterval": 0
+  },
+  {
+   "uuid": "daa21f3a-b59b-4abb-8590-5aff6dfb53ef",
+   "type": "http",
+   "documentation": "Plans list \u2014 paginated envelope wrapping the plan1 CRUD bucket",
+   "method": "get",
+   "endpoint": "subscriptions/plans",
+   "responses": [
+    {
+     "uuid": "08a03984-7a81-413c-8272-d38855db9097",
+     "body": "{\"results\":{{data 'plan1'}},\"count\":{{data 'plan1' 'length'}},\"next\":null,\"previous\":null}",
+     "latency": 0,
+     "statusCode": 200,
+     "label": "plan1 paginated list",
+     "headers": [
+      {
+       "key": "Content-Type",
+       "value": "application/json"
+      }
+     ],
+     "bodyType": "INLINE",
+     "filePath": "",
+     "databucketID": "",
+     "sendFileAsBody": false,
+     "rules": [],
+     "rulesOperator": "OR",
+     "disableTemplating": false,
+     "fallbackTo404": false,
+     "default": true,
+     "crudKey": "id",
+     "callbacks": []
+    }
+   ],
+   "responseMode": null,
+   "streamingMode": null,
+   "streamingInterval": 0
+  },
+  {
+   "uuid": "0c7aca48-90ab-4e73-8e51-e4e90149af89",
+   "type": "crud",
+   "documentation": "Plans CRUD \u2014 plan1 bucket (POST/PATCH/DELETE/GET-by-id)",
+   "method": "",
+   "endpoint": "subscriptions/plans",
+   "responses": [
+    {
+     "uuid": "67b652be-0fdb-4203-882c-df0ca7515903",
+     "body": "",
+     "latency": 0,
+     "statusCode": 200,
+     "label": "plan1 data bucket",
+     "headers": [],
+     "bodyType": "DATABUCKET",
+     "filePath": "",
+     "databucketID": "plan1",
+     "sendFileAsBody": false,
+     "rules": [],
+     "rulesOperator": "OR",
+     "disableTemplating": false,
+     "fallbackTo404": false,
+     "default": true,
+     "crudKey": "id",
+     "callbacks": []
+    }
+   ],
+   "responseMode": null,
+   "streamingMode": null,
+   "streamingInterval": 0
+  },
+  {
+   "uuid": "ec1d44b1-50ae-46a3-9518-a77d5eca1376",
+   "type": "http",
+   "documentation": "Devices list \u2014 paginated envelope wrapping the dev1 CRUD bucket",
+   "method": "get",
+   "endpoint": "controller/device",
+   "responses": [
+    {
+     "uuid": "6506bf56-038f-4a09-a933-2bb9b561ca07",
+     "body": "{\"results\":{{data 'dev1'}},\"count\":{{data 'dev1' 'length'}},\"next\":null,\"previous\":null}",
+     "latency": 0,
+     "statusCode": 200,
+     "label": "dev1 paginated list",
+     "headers": [
+      {
+       "key": "Content-Type",
+       "value": "application/json"
+      }
+     ],
+     "bodyType": "INLINE",
+     "filePath": "",
+     "databucketID": "",
+     "sendFileAsBody": false,
+     "rules": [],
+     "rulesOperator": "OR",
+     "disableTemplating": false,
+     "fallbackTo404": false,
+     "default": true,
+     "crudKey": "id",
+     "callbacks": []
+    }
+   ],
+   "responseMode": null,
+   "streamingMode": null,
+   "streamingInterval": 0
+  },
+  {
+   "uuid": "df080f12-11e0-4ee1-8df7-9139342bc448",
+   "type": "crud",
+   "documentation": "Devices CRUD \u2014 dev1 bucket (POST/PATCH/DELETE/GET-by-id)",
+   "method": "",
+   "endpoint": "controller/device",
+   "responses": [
+    {
+     "uuid": "509e8533-32ba-405c-9bab-641bda976487",
+     "body": "",
+     "latency": 0,
+     "statusCode": 200,
+     "label": "dev1 data bucket",
+     "headers": [],
+     "bodyType": "DATABUCKET",
+     "filePath": "",
+     "databucketID": "dev1",
+     "sendFileAsBody": false,
+     "rules": [],
+     "rulesOperator": "OR",
+     "disableTemplating": false,
+     "fallbackTo404": false,
+     "default": true,
+     "crudKey": "id",
+     "callbacks": []
+    }
+   ],
+   "responseMode": null,
+   "streamingMode": null,
+   "streamingInterval": 0
+  },
+  {
+   "uuid": "0ec3b68d-e120-4b7c-afbc-8db17be1a24a",
+   "type": "http",
+   "documentation": "Sites list \u2014 paginated envelope wrapping the loc1 CRUD bucket",
+   "method": "get",
+   "endpoint": "controller/location",
+   "responses": [
+    {
+     "uuid": "5db47063-59fd-490d-9297-5fffd7ca9b9a",
+     "body": "{\"results\":{{data 'loc1'}},\"count\":{{data 'loc1' 'length'}},\"next\":null,\"previous\":null}",
+     "latency": 0,
+     "statusCode": 200,
+     "label": "loc1 paginated list",
+     "headers": [
+      {
+       "key": "Content-Type",
+       "value": "application/json"
+      }
+     ],
+     "bodyType": "INLINE",
+     "filePath": "",
+     "databucketID": "",
+     "sendFileAsBody": false,
+     "rules": [],
+     "rulesOperator": "OR",
+     "disableTemplating": false,
+     "fallbackTo404": false,
+     "default": true,
+     "crudKey": "id",
+     "callbacks": []
+    }
+   ],
+   "responseMode": null,
+   "enabled": true
+  },
+  {
+   "uuid": "e4927a65-9969-46cb-a470-d1ab3edfad54",
+   "type": "http",
+   "documentation": "CORS preflight \u2014 returns 204 + all Access-Control-* headers for every OPTIONS request",
+   "method": "options",
+   "endpoint": "*",
+   "responses": [
+    {
+     "uuid": "66ba8255-b083-4d0b-a3b9-d3faeaff8b92",
+     "body": "",
+     "latency": 0,
+     "statusCode": 204,
+     "label": "",
+     "headers": [
+      {
+       "key": "Access-Control-Allow-Origin",
+       "value": "*"
+      },
+      {
+       "key": "Access-Control-Allow-Methods",
+       "value": "GET, POST, PUT, PATCH, DELETE, OPTIONS, HEAD"
+      },
+      {
+       "key": "Access-Control-Allow-Headers",
+       "value": "Content-Type, Authorization, Accept, Origin, X-Requested-With, Cache-Control"
+      },
+      {
+       "key": "Access-Control-Expose-Headers",
+       "value": "Content-Type, X-Total-Count"
+      },
+      {
+       "key": "Access-Control-Max-Age",
+       "value": "86400"
+      }
+     ],
+     "bodyType": "INLINE",
+     "filePath": "",
+     "databucketID": "",
+     "sendFileAsBody": false,
+     "rules": [],
+     "rulesOperator": "OR",
+     "disableTemplating": false,
+     "fallbackTo404": false,
+     "default": true,
+     "crudKey": "id",
+     "callbacks": []
+    }
+   ],
+   "responseMode": null,
+   "streamingMode": null,
+   "streamingInterval": 0
+  },
+  {
+   "uuid": "dc9ebc60-5000-440a-84c8-c441538dd0d8",
+   "type": "http",
+   "documentation": "Obtain auth token \u2014 accepts any credentials, no Authorization header required",
+   "method": "post",
+   "endpoint": "users/token/",
+   "responses": [
+    {
+     "uuid": "b4c58dfb-e5ee-453b-a068-5d51a38be36e",
+     "body": "{\"token\": \"eyJhbGciOiJub25lIiwidHlwIjoiSldUIn0.eyJzdWIiOiIxMTExMTExMS0xMTExLTExMTEtMTExMS0xMTExMTExMTExMTEiLCJ1c2VyX2lkIjoiMTExMTExMTEtMTExMS0xMTExLTExMTEtMTExMTExMTExMTExIiwidXNlcm5hbWUiOiJzdXBlcmFkbWluIiwiZW1haWwiOiJzdXBlcmFkbWluQHdpd2VlYi5kZXYiLCJpYXQiOjE3NTAwMDAwMDAsImV4cCI6MTkwMDAwMDAwMH0.mock-signature\"}",
+     "latency": 0,
+     "statusCode": 200,
+     "label": "token:superadmin",
+     "headers": [
+      {
+       "key": "Content-Type",
+       "value": "application/json"
+      }
+     ],
+     "bodyType": "INLINE",
+     "filePath": "",
+     "databucketID": "",
+     "sendFileAsBody": false,
+     "rules": [
+      {
+       "target": "body",
+       "modifier": "username",
+       "value": "superadmin",
+       "operator": "equals",
+       "invert": false
+      },
+      {
+       "target": "body",
+       "modifier": "username",
+       "value": "superadmin@wiweeb.dev",
+       "operator": "equals",
+       "invert": false
+      },
+      {
+       "target": "body",
+       "modifier": "email",
+       "value": "superadmin@wiweeb.dev",
+       "operator": "equals",
+       "invert": false
+      }
+     ],
+     "rulesOperator": "OR",
+     "disableTemplating": false,
+     "fallbackTo404": false,
+     "default": false,
+     "crudKey": "id",
+     "callbacks": []
+    },
+    {
+     "uuid": "88aa06a8-cddd-4641-a755-0279da00e473",
+     "body": "{\"token\": \"eyJhbGciOiJub25lIiwidHlwIjoiSldUIn0.eyJzdWIiOiIyMjIyMjIyMi0yMjIyLTIyMjItMjIyMi0yMjIyMjIyMjIyMjIiLCJ1c2VyX2lkIjoiMjIyMjIyMjItMjIyMi0yMjIyLTIyMjItMjIyMjIyMjIyMjIyIiwidXNlcm5hbWUiOiJkZWxlZ2F0ZSIsImVtYWlsIjoiZGVsZWdhdGVAd2l3ZWViLmRldiIsImlhdCI6MTc1MDAwMDAwMCwiZXhwIjoxOTAwMDAwMDAwfQ.mock-signature\"}",
+     "latency": 0,
+     "statusCode": 200,
+     "label": "token:delegate",
+     "headers": [
+      {
+       "key": "Content-Type",
+       "value": "application/json"
+      }
+     ],
+     "bodyType": "INLINE",
+     "filePath": "",
+     "databucketID": "",
+     "sendFileAsBody": false,
+     "rules": [
+      {
+       "target": "body",
+       "modifier": "username",
+       "value": "delegate",
+       "operator": "equals",
+       "invert": false
+      },
+      {
+       "target": "body",
+       "modifier": "username",
+       "value": "delegate@wiweeb.dev",
+       "operator": "equals",
+       "invert": false
+      },
+      {
+       "target": "body",
+       "modifier": "email",
+       "value": "delegate@wiweeb.dev",
+       "operator": "equals",
+       "invert": false
+      }
+     ],
+     "rulesOperator": "OR",
+     "disableTemplating": false,
+     "fallbackTo404": false,
+     "default": false,
+     "crudKey": "id",
+     "callbacks": []
+    },
+    {
+     "uuid": "a866da6f-3cf8-4971-8e4a-ac3a91cc2f1a",
+     "body": "{\"token\": \"eyJhbGciOiJub25lIiwidHlwIjoiSldUIn0.eyJzdWIiOiIzMzMzMzMzMy0zMzMzLTMzMzMtMzMzMy0zMzMzMzMzMzMzMzMiLCJ1c2VyX2lkIjoiMzMzMzMzMzMtMzMzMy0zMzMzLTMzMzMtMzMzMzMzMzMzMzMzIiwidXNlcm5hbWUiOiJhZG1pbiIsImVtYWlsIjoiYWRtaW5Ad2l3ZWViLmRldiIsImlhdCI6MTc1MDAwMDAwMCwiZXhwIjoxOTAwMDAwMDAwfQ.mock-signature\"}",
+     "latency": 0,
+     "statusCode": 200,
+     "label": "token:admin",
+     "headers": [
+      {
+       "key": "Content-Type",
+       "value": "application/json"
+      }
+     ],
+     "bodyType": "INLINE",
+     "filePath": "",
+     "databucketID": "",
+     "sendFileAsBody": false,
+     "rules": [
+      {
+       "target": "body",
+       "modifier": "username",
+       "value": "admin",
+       "operator": "equals",
+       "invert": false
+      },
+      {
+       "target": "body",
+       "modifier": "username",
+       "value": "admin@wiweeb.dev",
+       "operator": "equals",
+       "invert": false
+      },
+      {
+       "target": "body",
+       "modifier": "email",
+       "value": "admin@wiweeb.dev",
+       "operator": "equals",
+       "invert": false
+      }
+     ],
+     "rulesOperator": "OR",
+     "disableTemplating": false,
+     "fallbackTo404": false,
+     "default": false,
+     "crudKey": "id",
+     "callbacks": []
+    },
+    {
+     "uuid": "41f0bb24-e7e8-46b9-a58f-b7b3091dbff7",
+     "body": "{\"token\": \"eyJhbGciOiJub25lIiwidHlwIjoiSldUIn0.eyJzdWIiOiI0NDQ0NDQ0NC00NDQ0LTQ0NDQtNDQ0NC00NDQ0NDQ0NDQ0NDQiLCJ1c2VyX2lkIjoiNDQ0NDQ0NDQtNDQ0NC00NDQ0LTQ0NDQtNDQ0NDQ0NDQ0NDQ0IiwidXNlcm5hbWUiOiJ2aWV3ZXIiLCJlbWFpbCI6InZpZXdlckB3aXdlZWIuZGV2IiwiaWF0IjoxNzUwMDAwMDAwLCJleHAiOjE5MDAwMDAwMDB9.mock-signature\"}",
+     "latency": 0,
+     "statusCode": 200,
+     "label": "token:viewer",
+     "headers": [
+      {
+       "key": "Content-Type",
+       "value": "application/json"
+      }
+     ],
+     "bodyType": "INLINE",
+     "filePath": "",
+     "databucketID": "",
+     "sendFileAsBody": false,
+     "rules": [
+      {
+       "target": "body",
+       "modifier": "username",
+       "value": "viewer",
+       "operator": "equals",
+       "invert": false
+      },
+      {
+       "target": "body",
+       "modifier": "username",
+       "value": "viewer@wiweeb.dev",
+       "operator": "equals",
+       "invert": false
+      },
+      {
+       "target": "body",
+       "modifier": "email",
+       "value": "viewer@wiweeb.dev",
+       "operator": "equals",
+       "invert": false
+      }
+     ],
+     "rulesOperator": "OR",
+     "disableTemplating": false,
+     "fallbackTo404": false,
+     "default": false,
+     "crudKey": "id",
+     "callbacks": []
+    },
+    {
+     "uuid": "61108e06-3fff-4f85-8e0c-273dd15271da",
+     "body": "{\"token\": \"eyJhbGciOiJub25lIiwidHlwIjoiSldUIn0.eyJzdWIiOiIxMTExMTExMS0xMTExLTExMTEtMTExMS0xMTExMTExMTExMTEiLCJ1c2VyX2lkIjoiMTExMTExMTEtMTExMS0xMTExLTExMTEtMTExMTExMTExMTExIiwidXNlcm5hbWUiOiJzdXBlcmFkbWluIiwiZW1haWwiOiJzdXBlcmFkbWluQHdpd2VlYi5kZXYiLCJpYXQiOjE3NTAwMDAwMDAsImV4cCI6MTkwMDAwMDAwMH0.mock-signature\"}",
+     "latency": 0,
+     "statusCode": 200,
+     "label": "token:default(superadmin)",
+     "headers": [
+      {
+       "key": "Content-Type",
+       "value": "application/json"
+      }
+     ],
+     "bodyType": "INLINE",
+     "filePath": "",
+     "databucketID": "",
+     "sendFileAsBody": false,
+     "rules": [],
+     "rulesOperator": "OR",
+     "disableTemplating": false,
+     "fallbackTo404": false,
+     "default": true,
+     "crudKey": "id",
+     "callbacks": []
+    }
+   ],
+   "responseMode": null,
+   "streamingMode": null,
+   "streamingInterval": 0
+  },
+  {
+   "uuid": "ac954dca-c71a-4d73-978d-061823752234",
+   "type": "http",
+   "documentation": "Current user profile \u2014 returns a static SuperUserDetail object (not a paginated list)",
+   "method": "get",
+   "endpoint": "auth/me/",
+   "responses": [
+    {
+     "uuid": "459f667d-0349-49cc-bd7e-d40988d4c2e7",
+     "body": "{{data 'accounts' '0'}}",
+     "latency": 0,
+     "statusCode": 200,
+     "label": "me:superadmin",
+     "headers": [
+      {
+       "key": "Content-Type",
+       "value": "application/json"
+      }
+     ],
+     "bodyType": "INLINE",
+     "filePath": "",
+     "databucketID": "",
+     "sendFileAsBody": false,
+     "rules": [
+      {
+       "target": "header",
+       "modifier": "Authorization",
+       "value": "Bearer eyJhbGciOiJub25lIiwidHlwIjoiSldUIn0.eyJzdWIiOiIxMTExMTExMS0xMTExLTExMTEtMTExMS0xMTExMTExMTExMTEiLCJ1c2VyX2lkIjoiMTExMTExMTEtMTExMS0xMTExLTExMTEtMTExMTExMTExMTExIiwidXNlcm5hbWUiOiJzdXBlcmFkbWluIiwiZW1haWwiOiJzdXBlcmFkbWluQHdpd2VlYi5kZXYiLCJpYXQiOjE3NTAwMDAwMDAsImV4cCI6MTkwMDAwMDAwMH0.mock-signature",
+       "operator": "equals",
+       "invert": false
+      }
+     ],
+     "rulesOperator": "OR",
+     "disableTemplating": false,
+     "fallbackTo404": false,
+     "default": false,
+     "crudKey": "id",
+     "callbacks": []
+    },
+    {
+     "uuid": "823c4d7d-bfef-49e9-ab35-9332a972a21b",
+     "body": "{{data 'accounts' '1'}}",
+     "latency": 0,
+     "statusCode": 200,
+     "label": "me:delegate",
+     "headers": [
+      {
+       "key": "Content-Type",
+       "value": "application/json"
+      }
+     ],
+     "bodyType": "INLINE",
+     "filePath": "",
+     "databucketID": "",
+     "sendFileAsBody": false,
+     "rules": [
+      {
+       "target": "header",
+       "modifier": "Authorization",
+       "value": "Bearer eyJhbGciOiJub25lIiwidHlwIjoiSldUIn0.eyJzdWIiOiIyMjIyMjIyMi0yMjIyLTIyMjItMjIyMi0yMjIyMjIyMjIyMjIiLCJ1c2VyX2lkIjoiMjIyMjIyMjItMjIyMi0yMjIyLTIyMjItMjIyMjIyMjIyMjIyIiwidXNlcm5hbWUiOiJkZWxlZ2F0ZSIsImVtYWlsIjoiZGVsZWdhdGVAd2l3ZWViLmRldiIsImlhdCI6MTc1MDAwMDAwMCwiZXhwIjoxOTAwMDAwMDAwfQ.mock-signature",
+       "operator": "equals",
+       "invert": false
+      }
+     ],
+     "rulesOperator": "OR",
+     "disableTemplating": false,
+     "fallbackTo404": false,
+     "default": false,
+     "crudKey": "id",
+     "callbacks": []
+    },
+    {
+     "uuid": "ed6e51ac-ee1a-4871-907b-419fb18b49b1",
+     "body": "{{data 'accounts' '2'}}",
+     "latency": 0,
+     "statusCode": 200,
+     "label": "me:admin",
+     "headers": [
+      {
+       "key": "Content-Type",
+       "value": "application/json"
+      }
+     ],
+     "bodyType": "INLINE",
+     "filePath": "",
+     "databucketID": "",
+     "sendFileAsBody": false,
+     "rules": [
+      {
+       "target": "header",
+       "modifier": "Authorization",
+       "value": "Bearer eyJhbGciOiJub25lIiwidHlwIjoiSldUIn0.eyJzdWIiOiIzMzMzMzMzMy0zMzMzLTMzMzMtMzMzMy0zMzMzMzMzMzMzMzMiLCJ1c2VyX2lkIjoiMzMzMzMzMzMtMzMzMy0zMzMzLTMzMzMtMzMzMzMzMzMzMzMzIiwidXNlcm5hbWUiOiJhZG1pbiIsImVtYWlsIjoiYWRtaW5Ad2l3ZWViLmRldiIsImlhdCI6MTc1MDAwMDAwMCwiZXhwIjoxOTAwMDAwMDAwfQ.mock-signature",
+       "operator": "equals",
+       "invert": false
+      }
+     ],
+     "rulesOperator": "OR",
+     "disableTemplating": false,
+     "fallbackTo404": false,
+     "default": false,
+     "crudKey": "id",
+     "callbacks": []
+    },
+    {
+     "uuid": "dbd4e228-21c9-4c82-b624-27ec23d5a2eb",
+     "body": "{{data 'accounts' '3'}}",
+     "latency": 0,
+     "statusCode": 200,
+     "label": "me:viewer",
+     "headers": [
+      {
+       "key": "Content-Type",
+       "value": "application/json"
+      }
+     ],
+     "bodyType": "INLINE",
+     "filePath": "",
+     "databucketID": "",
+     "sendFileAsBody": false,
+     "rules": [
+      {
+       "target": "header",
+       "modifier": "Authorization",
+       "value": "Bearer eyJhbGciOiJub25lIiwidHlwIjoiSldUIn0.eyJzdWIiOiI0NDQ0NDQ0NC00NDQ0LTQ0NDQtNDQ0NC00NDQ0NDQ0NDQ0NDQiLCJ1c2VyX2lkIjoiNDQ0NDQ0NDQtNDQ0NC00NDQ0LTQ0NDQtNDQ0NDQ0NDQ0NDQ0IiwidXNlcm5hbWUiOiJ2aWV3ZXIiLCJlbWFpbCI6InZpZXdlckB3aXdlZWIuZGV2IiwiaWF0IjoxNzUwMDAwMDAwLCJleHAiOjE5MDAwMDAwMDB9.mock-signature",
+       "operator": "equals",
+       "invert": false
+      }
+     ],
+     "rulesOperator": "OR",
+     "disableTemplating": false,
+     "fallbackTo404": false,
+     "default": false,
+     "crudKey": "id",
+     "callbacks": []
+    },
+    {
+     "uuid": "4e632f6b-1bb9-4fcc-b8b0-52cbc78e83f1",
+     "body": "{{data 'accounts' '0'}}",
+     "latency": 0,
+     "statusCode": 200,
+     "label": "me:default(superadmin)",
+     "headers": [
+      {
+       "key": "Content-Type",
+       "value": "application/json"
+      }
+     ],
+     "bodyType": "INLINE",
+     "filePath": "",
+     "databucketID": "",
+     "sendFileAsBody": false,
+     "rules": [],
+     "rulesOperator": "OR",
+     "disableTemplating": false,
+     "fallbackTo404": false,
+     "default": true,
+     "crudKey": "id",
+     "callbacks": []
+    }
+   ],
+   "responseMode": null,
+   "streamingMode": null,
+   "streamingInterval": 0
+  },
+  {
+   "uuid": "4199e7bd-cf74-42df-9bc8-f0f3554d915f",
+   "type": "http",
+   "documentation": "List users \u2014 paginated envelope wrapping the usr1 CRUD bucket",
+   "method": "get",
+   "endpoint": "users/user",
+   "responses": [
+    {
+     "uuid": "ffb7cd55-22b5-48c4-ab2c-0f3d9f923a0a",
+     "body": "{\"results\":{{data 'usr1'}},\"count\":{{data 'usr1' 'length'}},\"next\":null,\"previous\":null}",
+     "latency": 0,
+     "statusCode": 200,
+     "label": "",
+     "headers": [],
+     "bodyType": "INLINE",
+     "filePath": "",
+     "databucketID": "",
+     "sendFileAsBody": false,
+     "rules": [],
+     "rulesOperator": "OR",
+     "disableTemplating": false,
+     "fallbackTo404": false,
+     "default": true,
+     "crudKey": "id",
+     "callbacks": []
+    }
+   ],
+   "responseMode": null,
+   "streamingMode": null,
+   "streamingInterval": 0
+  },
+  {
+   "uuid": "7dd895d3-e7d0-4b39-bcc5-1631a925dd1e",
+   "type": "crud",
+   "documentation": "Users CRUD \u2014 GET list/detail, POST create, PUT/PATCH update, DELETE. Backed by 'Users' data bucket.",
+   "method": "",
+   "endpoint": "users/user",
+   "responses": [
+    {
+     "uuid": "03233f85-74e4-4569-b5ba-be7db541c62a",
+     "body": "",
+     "latency": 0,
+     "statusCode": 200,
+     "label": "Users data bucket",
+     "headers": [],
+     "bodyType": "DATABUCKET",
+     "filePath": "",
+     "databucketID": "usr1",
+     "sendFileAsBody": false,
+     "rules": [],
+     "rulesOperator": "OR",
+     "disableTemplating": false,
+     "fallbackTo404": false,
+     "default": true,
+     "crudKey": "id",
+     "callbacks": []
+    }
+   ],
+   "responseMode": null,
+   "streamingMode": null,
+   "streamingInterval": 0
+  },
+  {
+   "uuid": "6ad5cb4e-113a-485d-82d4-d9c5c1888225",
+   "type": "http",
+   "documentation": "List organizations \u2014 paginated envelope wrapping the org1 CRUD bucket",
+   "method": "get",
+   "endpoint": "users/organization",
+   "responses": [
+    {
+     "uuid": "c3cdf8a3-cc40-486a-a124-13d60f0bb9ca",
+     "body": "{\"results\":{{data 'org1'}},\"count\":{{data 'org1' 'length'}},\"next\":null,\"previous\":null}",
+     "latency": 0,
+     "statusCode": 200,
+     "label": "",
+     "headers": [],
+     "bodyType": "INLINE",
+     "filePath": "",
+     "databucketID": "",
+     "sendFileAsBody": false,
+     "rules": [],
+     "rulesOperator": "OR",
+     "disableTemplating": false,
+     "fallbackTo404": false,
+     "default": true,
+     "crudKey": "id",
+     "callbacks": []
+    }
+   ],
+   "responseMode": null,
+   "streamingMode": null,
+   "streamingInterval": 0
+  },
+  {
+   "uuid": "ab1467a9-d81d-45bf-9a0d-08a8ac566396",
+   "type": "crud",
+   "documentation": "Organizations CRUD \u2014 GET list/detail, POST create, PUT/PATCH update, DELETE. Backed by 'Organizations' data bucket.",
+   "method": "",
+   "endpoint": "users/organization",
+   "responses": [
+    {
+     "uuid": "f140d482-6438-45f4-933a-c645301e5077",
+     "body": "",
+     "latency": 0,
+     "statusCode": 200,
+     "label": "Organizations data bucket",
+     "headers": [],
+     "bodyType": "DATABUCKET",
+     "filePath": "",
+     "databucketID": "org1",
+     "sendFileAsBody": false,
+     "rules": [],
+     "rulesOperator": "OR",
+     "disableTemplating": false,
+     "fallbackTo404": false,
+     "default": true,
+     "crudKey": "id",
+     "callbacks": []
+    }
+   ],
+   "responseMode": null,
+   "streamingMode": null,
+   "streamingInterval": 0
+  },
+  {
+   "uuid": "81b679a5-1590-4bbb-b9f4-8b840dbfd3ab",
+   "type": "http",
+   "documentation": "List groups \u2014 paginated envelope wrapping the grp1 CRUD bucket",
+   "method": "get",
+   "endpoint": "users/group",
+   "responses": [
+    {
+     "uuid": "76078983-24bc-48fb-b089-b4cfc4f1cf35",
+     "body": "{\"results\":{{data 'grp1'}},\"count\":{{data 'grp1' 'length'}},\"next\":null,\"previous\":null}",
+     "latency": 0,
+     "statusCode": 200,
+     "label": "",
+     "headers": [],
+     "bodyType": "INLINE",
+     "filePath": "",
+     "databucketID": "",
+     "sendFileAsBody": false,
+     "rules": [],
+     "rulesOperator": "OR",
+     "disableTemplating": false,
+     "fallbackTo404": false,
+     "default": true,
+     "crudKey": "id",
+     "callbacks": []
+    }
+   ],
+   "responseMode": null,
+   "streamingMode": null,
+   "streamingInterval": 0
+  },
+  {
+   "uuid": "f18143d7-bf76-41b9-aca4-054155bb5efb",
+   "type": "crud",
+   "documentation": "Groups CRUD \u2014 GET list/detail, POST create, PUT/PATCH update, DELETE. Backed by 'Groups' data bucket.",
+   "method": "",
+   "endpoint": "users/group",
+   "responses": [
+    {
+     "uuid": "48bd7158-3d8b-4c75-9984-2d0058effcd1",
+     "body": "",
+     "latency": 0,
+     "statusCode": 200,
+     "label": "Groups data bucket",
+     "headers": [],
+     "bodyType": "DATABUCKET",
+     "filePath": "",
+     "databucketID": "grp1",
+     "sendFileAsBody": false,
+     "rules": [],
+     "rulesOperator": "OR",
+     "disableTemplating": false,
+     "fallbackTo404": false,
+     "default": true,
+     "crudKey": "id",
+     "callbacks": []
+    }
+   ],
+   "responseMode": null,
+   "streamingMode": null,
+   "streamingInterval": 0
+  },
+  {
+   "uuid": "061f8a31-f184-48e3-8cac-aa74f258fa8b",
+   "type": "http",
+   "documentation": "Catch-all GET: returns empty paginated list for any unimplemented GET endpoint",
+   "method": "get",
+   "endpoint": "*",
+   "responses": [
+    {
+     "uuid": "9c4cccce-415d-44ea-b710-c57dd0fc3222",
+     "body": "{\"count\": 0, \"next\": null, \"previous\": null, \"results\": []}",
+     "latency": 0,
+     "statusCode": 200,
+     "label": "Empty list fallback",
+     "headers": [],
+     "bodyType": "INLINE",
+     "filePath": "",
+     "databucketID": "",
+     "sendFileAsBody": false,
+     "rules": [],
+     "rulesOperator": "OR",
+     "disableTemplating": false,
+     "fallbackTo404": false,
+     "default": true,
+     "crudKey": "id",
+     "callbacks": []
+    }
+   ],
+   "responseMode": null,
+   "streamingMode": null,
+   "streamingInterval": 0
+  },
+  {
+   "uuid": "d519ac5e-d71b-4171-887c-576bfb2f507d",
+   "type": "http",
+   "documentation": "Catch-all: returns 200 {} for any unimplemented POST/PUT/PATCH/DELETE endpoint",
+   "method": "all",
+   "endpoint": "*",
+   "responses": [
+    {
+     "uuid": "645ee95c-e0f7-4d48-b0e7-e1a9840e619b",
+     "body": "{}",
+     "latency": 0,
+     "statusCode": 200,
+     "label": "Empty object fallback",
+     "headers": [],
+     "bodyType": "INLINE",
+     "filePath": "",
+     "databucketID": "",
+     "sendFileAsBody": false,
+     "rules": [],
+     "rulesOperator": "OR",
+     "disableTemplating": false,
+     "fallbackTo404": false,
+     "default": true,
+     "crudKey": "id",
+     "callbacks": []
+    }
+   ],
+   "responseMode": null,
+   "streamingMode": null,
+   "streamingInterval": 0
+  },
+  {
+   "uuid": "b0617e3e-a17e-4495-a1ed-b8e1dbd80312",
+   "type": "crud",
+   "documentation": "Sites CRUD \u2014 loc1 bucket",
+   "method": "",
+   "endpoint": "controller/location",
+   "responses": [
+    {
+     "uuid": "6353abb8-315f-4177-bb97-155359f1bd5a",
+     "body": "",
+     "latency": 0,
+     "statusCode": 200,
+     "label": "loc1 data bucket",
+     "headers": [],
+     "bodyType": "DATABUCKET",
+     "filePath": "",
+     "databucketID": "loc1",
+     "sendFileAsBody": false,
+     "rules": [],
+     "rulesOperator": "OR",
+     "disableTemplating": false,
+     "fallbackTo404": false,
+     "default": true,
+     "crudKey": "id",
+     "callbacks": []
+    }
+   ],
+   "responseMode": null,
+   "streamingMode": null,
+   "streamingInterval": 0
+  }
+ ],
+ "rootChildren": [
+  {
+   "type": "route",
+   "uuid": "0ec3b68d-e120-4b7c-afbc-8db17be1a24a"
+  },
+  {
+   "type": "route",
+   "uuid": "b0617e3e-a17e-4495-a1ed-b8e1dbd80312"
+  },
+  {
+   "type": "route",
+   "uuid": "ec1d44b1-50ae-46a3-9518-a77d5eca1376"
+  },
+  {
+   "type": "route",
+   "uuid": "df080f12-11e0-4ee1-8df7-9139342bc448"
+  },
+  {
+   "type": "route",
+   "uuid": "b8162b78-ba27-4be8-b732-08c5cb0315bd"
+  },
+  {
+   "type": "route",
+   "uuid": "daa21f3a-b59b-4abb-8590-5aff6dfb53ef"
+  },
+  {
+   "type": "route",
+   "uuid": "0c7aca48-90ab-4e73-8e51-e4e90149af89"
+  },
+  {
+   "type": "route",
+   "uuid": "d4e3d8ed-d37d-4932-9122-cf4105f464c1"
+  },
+  {
+   "type": "route",
+   "uuid": "f71932d2-a70e-4ba8-8614-9ad5777bf16c"
+  },
+  {
+   "type": "route",
+   "uuid": "c1583f28-2b77-4e8c-bd7d-7b6b5d87fc89"
+  },
+  {
+   "type": "route",
+   "uuid": "0ead0683-19f6-4143-9f25-8addba1338e7"
+  },
+  {
+   "type": "route",
+   "uuid": "b02af532-8825-4e03-9782-ad29f587dbae"
+  },
+  {
+   "type": "route",
+   "uuid": "e4927a65-9969-46cb-a470-d1ab3edfad54"
+  },
+  {
+   "type": "route",
+   "uuid": "dc9ebc60-5000-440a-84c8-c441538dd0d8"
+  },
+  {
+   "type": "route",
+   "uuid": "ac954dca-c71a-4d73-978d-061823752234"
+  },
+  {
+   "type": "route",
+   "uuid": "4199e7bd-cf74-42df-9bc8-f0f3554d915f"
+  },
+  {
+   "type": "route",
+   "uuid": "7dd895d3-e7d0-4b39-bcc5-1631a925dd1e"
+  },
+  {
+   "type": "route",
+   "uuid": "6ad5cb4e-113a-485d-82d4-d9c5c1888225"
+  },
+  {
+   "type": "route",
+   "uuid": "ab1467a9-d81d-45bf-9a0d-08a8ac566396"
+  },
+  {
+   "type": "route",
+   "uuid": "81b679a5-1590-4bbb-b9f4-8b840dbfd3ab"
+  },
+  {
+   "type": "route",
+   "uuid": "f18143d7-bf76-41b9-aca4-054155bb5efb"
+  },
+  {
+   "type": "route",
+   "uuid": "061f8a31-f184-48e3-8cac-aa74f258fa8b"
+  },
+  {
+   "type": "route",
+   "uuid": "d519ac5e-d71b-4171-887c-576bfb2f507d"
+  }
+ ],
+ "proxyMode": true,
+ "proxyHost": "http://openwisp-prism:4010",
+ "proxyRemovePrefix": true,
+ "tlsOptions": {
+  "enabled": false,
+  "type": "CERT",
+  "pfxPath": "",
+  "certPath": "",
+  "keyPath": "",
+  "caPath": "",
+  "passphrase": ""
+ },
+ "cors": true,
+ "headers": [
+  {
+   "key": "Content-Type",
+   "value": "application/json"
+  },
+  {
+   "key": "Access-Control-Allow-Origin",
+   "value": "*"
+  },
+  {
+   "key": "Access-Control-Allow-Methods",
+   "value": "GET, POST, PUT, PATCH, DELETE, OPTIONS, HEAD"
+  },
+  {
+   "key": "Access-Control-Allow-Headers",
+   "value": "Content-Type, Authorization, Accept, Origin, X-Requested-With, Cache-Control"
+  },
+  {
+   "key": "Access-Control-Expose-Headers",
+   "value": "Content-Type, X-Total-Count"
+  },
+  {
+   "key": "Access-Control-Max-Age",
+   "value": "86400"
+  }
+ ],
+ "proxyReqHeaders": [
+  {
+   "key": "Authorization",
+   "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFkbWluIiwiaWF0IjoxNzM5MjgwMDAwLCJleHAiOjE3NDA0ODk2MDAsInVzZXJfaWQiOiIzZmE4NWY2NC01NzE3LTQ1NjItYjNmYy0yYzk2M2Y2NmFmYTYifQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c"
+  }
+ ],
+ "proxyResHeaders": [],
+ "data": [
+  {
+   "uuid": "d52785d7-0459-4e9f-bcbe-5a0b80df2d17",
+   "id": "org1",
+   "name": "Organizations",
+   "value": "[{\"id\":\"3fa85f64-5717-4562-b3fc-2c963f66afa6\",\"name\":\"{{faker 'company.name'}}\",\"is_active\":true,\"slug\":\"acme-network-solutions\",\"description\":\"{{faker 'lorem.sentence'}}\",\"email\":\"{{faker 'internet.email'}}\",\"url\":\"{{faker 'internet.url'}}\",\"owner\":{\"organization_user\":null},\"created\":\"2023-06-15T08:30:00.000Z\",\"modified\":\"2024-01-10T11:20:00.000Z\"},{\"id\":\"7c9e6679-7425-40de-944b-e07fc1f90ae7\",\"name\":\"{{faker 'company.name'}}\",\"is_active\":true,\"slug\":\"techwave-systems\",\"description\":\"{{faker 'lorem.sentence'}}\",\"email\":\"{{faker 'internet.email'}}\",\"url\":\"{{faker 'internet.url'}}\",\"owner\":{\"organization_user\":null},\"created\":\"2023-08-20T14:15:00.000Z\",\"modified\":\"2024-03-05T09:00:00.000Z\"},{\"id\":\"a1b9e6a4-83c2-4826-91aa-4f09b87a8a3c\",\"name\":\"{{faker 'company.name'}}\",\"is_active\":true,\"slug\":\"cloudbridge-ops\",\"description\":\"{{faker 'lorem.sentence'}}\",\"email\":\"{{faker 'internet.email'}}\",\"url\":\"{{faker 'internet.url'}}\",\"owner\":{\"organization_user\":null},\"created\":\"2023-10-05T09:45:00.000Z\",\"modified\":\"2024-04-18T14:30:00.000Z\"},{\"id\":\"8d7ef4d1-3c9e-4a5b-b3e8-0e2f5d7a8b9c\",\"name\":\"{{faker 'company.name'}}\",\"is_active\":false,\"slug\":\"netcore-innovations\",\"description\":\"{{faker 'lorem.sentence'}}\",\"email\":\"{{faker 'internet.email'}}\",\"url\":\"{{faker 'internet.url'}}\",\"owner\":{\"organization_user\":null},\"created\":\"2023-11-12T16:20:00.000Z\",\"modified\":\"2024-05-22T10:15:00.000Z\"},{\"id\":\"f2a8c7d4-6b9e-4f2a-8c3d-5e7a9b1c4f6e\",\"name\":\"{{faker 'company.name'}}\",\"is_active\":true,\"slug\":\"infra-works\",\"description\":\"{{faker 'lorem.sentence'}}\",\"email\":\"{{faker 'internet.email'}}\",\"url\":\"{{faker 'internet.url'}}\",\"owner\":{\"organization_user\":null},\"created\":\"2024-01-08T11:00:00.000Z\",\"modified\":\"2024-07-14T08:45:00.000Z\"},{\"id\":\"b3d6e8f1-2a7c-4b9d-8e1f-3a5c7d9e2f4b\",\"name\":\"{{faker 'company.name'}}\",\"is_active\":true,\"slug\":\"datalink-corp\",\"description\":\"{{faker 'lorem.sentence'}}\",\"email\":\"{{faker 'internet.email'}}\",\"url\":\"{{faker 'internet.url'}}\",\"owner\":{\"organization_user\":null},\"created\":\"2024-02-14T13:30:00.000Z\",\"modified\":\"2024-08-19T16:00:00.000Z\"},{\"id\":\"c4e7f9a2-3b8d-5c1e-9f2a-4b6d8e0f2a3c\",\"name\":\"{{faker 'company.name'}}\",\"is_active\":true,\"slug\":\"opennet-labs\",\"description\":\"{{faker 'lorem.sentence'}}\",\"email\":\"{{faker 'internet.email'}}\",\"url\":\"{{faker 'internet.url'}}\",\"owner\":{\"organization_user\":null},\"created\":\"2024-03-22T07:15:00.000Z\",\"modified\":\"2024-09-03T12:30:00.000Z\"},{\"id\":\"d5f8a0b3-4c9e-6d2f-0a3b-5c7e9f1a3b4d\",\"name\":\"{{faker 'company.name'}}\",\"is_active\":false,\"slug\":\"skybridge-technologies\",\"description\":\"{{faker 'lorem.sentence'}}\",\"email\":\"{{faker 'internet.email'}}\",\"url\":\"{{faker 'internet.url'}}\",\"owner\":{\"organization_user\":null},\"created\":\"2024-05-18T10:45:00.000Z\",\"modified\":\"2024-10-27T09:15:00.000Z\"},{\"id\":\"e6a9b1c4-5d0f-7e3a-1b4c-6d8f0a2b4c5e\",\"name\":\"{{faker 'company.name'}}\",\"is_active\":true,\"slug\":\"nexgen-networks\",\"description\":\"{{faker 'lorem.sentence'}}\",\"email\":\"{{faker 'internet.email'}}\",\"url\":\"{{faker 'internet.url'}}\",\"owner\":{\"organization_user\":null},\"created\":\"2024-07-03T15:00:00.000Z\",\"modified\":\"2024-11-15T14:00:00.000Z\"},{\"id\":\"f7b0c2d5-6e1a-8f4b-2c5d-7e9a1b3c5d6f\",\"name\":\"{{faker 'company.name'}}\",\"is_active\":true,\"slug\":\"ultranet-systems\",\"description\":\"{{faker 'lorem.sentence'}}\",\"email\":\"{{faker 'internet.email'}}\",\"url\":\"{{faker 'internet.url'}}\",\"owner\":{\"organization_user\":null},\"created\":\"2024-09-29T09:30:00.000Z\",\"modified\":\"2025-01-04T10:45:00.000Z\"}]",
+   "documentation": ""
+  },
+  {
+   "uuid": "384321a6-e5a8-47ae-8b83-e263d5510250",
+   "id": "usr1",
+   "name": "Users",
+   "value": "[{\"id\": \"a0000001-0000-0000-0000-000000000001\", \"username\": \"amina.admin\", \"first_name\": \"Amina\", \"last_name\": \"Admin\", \"email\": \"amina.admin@wiweeb.dev\", \"email_verified\": true, \"password\": \"pbkdf2_sha256$260000$mock$hashedpassword\", \"bio\": \"\", \"url\": \"\", \"company\": \"Wiweeb\", \"location\": \"\", \"phone_number\": null, \"birth_date\": null, \"notes\": \"\", \"is_active\": true, \"is_staff\": false, \"is_superuser\": false, \"last_login\": \"2026-06-01T09:00:00.000Z\", \"date_joined\": \"2024-01-01T08:00:00.000Z\", \"groups\": [], \"user_permissions\": [], \"organization_users\": [{\"organization\": \"3fa85f64-5717-4562-b3fc-2c963f66afa6\", \"is_admin\": true, \"is_owner\": false}], \"status\": \"active\", \"invite_token\": null}, {\"id\": \"a0000002-0000-0000-0000-000000000002\", \"username\": \"owen.owner\", \"first_name\": \"Owen\", \"last_name\": \"Owner\", \"email\": \"owen.owner@wiweeb.dev\", \"email_verified\": true, \"password\": \"pbkdf2_sha256$260000$mock$hashedpassword\", \"bio\": \"\", \"url\": \"\", \"company\": \"Wiweeb\", \"location\": \"\", \"phone_number\": null, \"birth_date\": null, \"notes\": \"\", \"is_active\": true, \"is_staff\": false, \"is_superuser\": false, \"last_login\": \"2026-06-01T09:00:00.000Z\", \"date_joined\": \"2024-01-01T08:00:00.000Z\", \"groups\": [], \"user_permissions\": [], \"organization_users\": [{\"organization\": \"3fa85f64-5717-4562-b3fc-2c963f66afa6\", \"is_admin\": true, \"is_owner\": true}], \"status\": \"active\", \"invite_token\": null}, {\"id\": \"a0000003-0000-0000-0000-000000000003\", \"username\": \"vera.viewer\", \"first_name\": \"Vera\", \"last_name\": \"Viewer\", \"email\": \"vera.viewer@wiweeb.dev\", \"email_verified\": true, \"password\": \"pbkdf2_sha256$260000$mock$hashedpassword\", \"bio\": \"\", \"url\": \"\", \"company\": \"Wiweeb\", \"location\": \"\", \"phone_number\": null, \"birth_date\": null, \"notes\": \"\", \"is_active\": true, \"is_staff\": false, \"is_superuser\": false, \"last_login\": \"2026-06-01T09:00:00.000Z\", \"date_joined\": \"2024-01-01T08:00:00.000Z\", \"groups\": [], \"user_permissions\": [], \"organization_users\": [{\"organization\": \"3fa85f64-5717-4562-b3fc-2c963f66afa6\", \"is_admin\": false, \"is_owner\": false}], \"status\": \"active\", \"invite_token\": null}, {\"id\": \"a0000004-0000-0000-0000-000000000004\", \"username\": \"nora.newhire\", \"first_name\": \"Nora\", \"last_name\": \"Newhire\", \"email\": \"nora.newhire@wiweeb.dev\", \"email_verified\": true, \"password\": \"pbkdf2_sha256$260000$mock$hashedpassword\", \"bio\": \"\", \"url\": \"\", \"company\": \"Wiweeb\", \"location\": \"\", \"phone_number\": null, \"birth_date\": null, \"notes\": \"\", \"is_active\": true, \"is_staff\": false, \"is_superuser\": false, \"last_login\": \"2026-06-01T09:00:00.000Z\", \"date_joined\": \"2024-01-01T08:00:00.000Z\", \"groups\": [], \"user_permissions\": [], \"organization_users\": [{\"organization\": \"3fa85f64-5717-4562-b3fc-2c963f66afa6\", \"is_admin\": false, \"is_owner\": false}], \"status\": \"active\", \"invite_token\": null}, {\"id\": \"b0000001-0000-0000-0000-000000000001\", \"username\": \"bruno.admin\", \"first_name\": \"Bruno\", \"last_name\": \"Admin\", \"email\": \"bruno.admin@wiweeb.dev\", \"email_verified\": true, \"password\": \"pbkdf2_sha256$260000$mock$hashedpassword\", \"bio\": \"\", \"url\": \"\", \"company\": \"Wiweeb\", \"location\": \"\", \"phone_number\": null, \"birth_date\": null, \"notes\": \"\", \"is_active\": true, \"is_staff\": false, \"is_superuser\": false, \"last_login\": \"2026-06-01T09:00:00.000Z\", \"date_joined\": \"2024-01-01T08:00:00.000Z\", \"groups\": [], \"user_permissions\": [], \"organization_users\": [{\"organization\": \"7c9e6679-7425-40de-944b-e07fc1f90ae7\", \"is_admin\": true, \"is_owner\": false}], \"status\": \"active\", \"invite_token\": null}, {\"id\": \"b0000002-0000-0000-0000-000000000002\", \"username\": \"bella.viewer\", \"first_name\": \"Bella\", \"last_name\": \"Viewer\", \"email\": \"bella.viewer@wiweeb.dev\", \"email_verified\": true, \"password\": \"pbkdf2_sha256$260000$mock$hashedpassword\", \"bio\": \"\", \"url\": \"\", \"company\": \"Wiweeb\", \"location\": \"\", \"phone_number\": null, \"birth_date\": null, \"notes\": \"\", \"is_active\": true, \"is_staff\": false, \"is_superuser\": false, \"last_login\": \"2026-06-01T09:00:00.000Z\", \"date_joined\": \"2024-01-01T08:00:00.000Z\", \"groups\": [], \"user_permissions\": [], \"organization_users\": [{\"organization\": \"7c9e6679-7425-40de-944b-e07fc1f90ae7\", \"is_admin\": false, \"is_owner\": false}], \"status\": \"active\", \"invite_token\": null}, {\"id\": \"a0000099-0000-0000-0000-000000000099\", \"username\": \"pending.invitee\", \"first_name\": \"Pending\", \"last_name\": \"Invitee\", \"email\": \"pending.invitee@wiweeb.dev\", \"email_verified\": false, \"password\": \"pbkdf2_sha256$260000$mock$hashedpassword\", \"bio\": \"\", \"url\": \"\", \"company\": \"Wiweeb\", \"location\": \"\", \"phone_number\": null, \"birth_date\": null, \"notes\": \"\", \"is_active\": false, \"is_staff\": false, \"is_superuser\": false, \"last_login\": null, \"date_joined\": \"2024-01-01T08:00:00.000Z\", \"groups\": [], \"user_permissions\": [], \"organization_users\": [{\"organization\": \"3fa85f64-5717-4562-b3fc-2c963f66afa6\", \"is_admin\": false, \"is_owner\": false}], \"status\": \"pending\", \"invite_token\": \"seed-invite-token-org-a\"}]",
+   "documentation": "Users (Phase 1). organization_users is a list; status active|pending + invite_token for invites."
+  },
+  {
+   "uuid": "b4b8354a-fae5-4a50-9cbe-432793b09451",
+   "id": "grp1",
+   "name": "Groups",
+   "value": "[{\"id\":1,\"name\":\"Network Administrators\",\"permissions\":[]},{\"id\":2,\"name\":\"Network Operators\",\"permissions\":[]},{\"id\":3,\"name\":\"Device Managers\",\"permissions\":[]},{\"id\":4,\"name\":\"Config Managers\",\"permissions\":[]},{\"id\":5,\"name\":\"Monitoring Viewers\",\"permissions\":[]},{\"id\":6,\"name\":\"Firmware Managers\",\"permissions\":[]},{\"id\":7,\"name\":\"Organization Owners\",\"permissions\":[]},{\"id\":8,\"name\":\"Organization Members\",\"permissions\":[]},{\"id\":9,\"name\":\"Support Staff\",\"permissions\":[]},{\"id\":10,\"name\":\"Read-Only Access\",\"permissions\":[]}]",
+   "documentation": ""
+  },
+  {
+   "uuid": "23df74ad-92b3-4cc5-8e2f-4cf8be95756a",
+   "id": "accounts",
+   "name": "Login Accounts",
+   "documentation": "4 role-spread login accounts (Phase 0 RBAC). organization_users is a list (multi-tenant).",
+   "value": "[{\"id\": \"11111111-1111-1111-1111-111111111111\", \"username\": \"superadmin\", \"first_name\": \"Sara\", \"last_name\": \"Owner\", \"email\": \"superadmin@wiweeb.dev\", \"email_verified\": true, \"bio\": \"\", \"url\": \"\", \"company\": \"Wiweeb\", \"location\": \"\", \"phone_number\": null, \"birth_date\": null, \"notes\": \"\", \"is_active\": true, \"is_staff\": true, \"is_superuser\": true, \"last_login\": \"2026-06-01T09:00:00.000Z\", \"date_joined\": \"2024-01-01T08:00:00.000Z\", \"groups\": [], \"user_permissions\": [], \"organization_users\": [{\"organization\": \"3fa85f64-5717-4562-b3fc-2c963f66afa6\", \"is_admin\": true, \"is_owner\": true}]}, {\"id\": \"22222222-2222-2222-2222-222222222222\", \"username\": \"delegate\", \"first_name\": \"Dan\", \"last_name\": \"Delegate\", \"email\": \"delegate@wiweeb.dev\", \"email_verified\": true, \"bio\": \"\", \"url\": \"\", \"company\": \"Wiweeb\", \"location\": \"\", \"phone_number\": null, \"birth_date\": null, \"notes\": \"\", \"is_active\": true, \"is_staff\": true, \"is_superuser\": false, \"last_login\": \"2026-06-01T09:00:00.000Z\", \"date_joined\": \"2024-01-01T08:00:00.000Z\", \"groups\": [], \"user_permissions\": [], \"organization_users\": [{\"organization\": \"3fa85f64-5717-4562-b3fc-2c963f66afa6\", \"is_admin\": true, \"is_owner\": false}, {\"organization\": \"7c9e6679-7425-40de-944b-e07fc1f90ae7\", \"is_admin\": true, \"is_owner\": false}]}, {\"id\": \"33333333-3333-3333-3333-333333333333\", \"username\": \"admin\", \"first_name\": \"Amina\", \"last_name\": \"Admin\", \"email\": \"admin@wiweeb.dev\", \"email_verified\": true, \"bio\": \"\", \"url\": \"\", \"company\": \"Wiweeb\", \"location\": \"\", \"phone_number\": null, \"birth_date\": null, \"notes\": \"\", \"is_active\": true, \"is_staff\": false, \"is_superuser\": false, \"last_login\": \"2026-06-01T09:00:00.000Z\", \"date_joined\": \"2024-01-01T08:00:00.000Z\", \"groups\": [], \"user_permissions\": [], \"organization_users\": [{\"organization\": \"3fa85f64-5717-4562-b3fc-2c963f66afa6\", \"is_admin\": true, \"is_owner\": false}]}, {\"id\": \"44444444-4444-4444-4444-444444444444\", \"username\": \"viewer\", \"first_name\": \"Victor\", \"last_name\": \"Viewer\", \"email\": \"viewer@wiweeb.dev\", \"email_verified\": true, \"bio\": \"\", \"url\": \"\", \"company\": \"Wiweeb\", \"location\": \"\", \"phone_number\": null, \"birth_date\": null, \"notes\": \"\", \"is_active\": true, \"is_staff\": false, \"is_superuser\": false, \"last_login\": \"2026-06-01T09:00:00.000Z\", \"date_joined\": \"2024-01-01T08:00:00.000Z\", \"groups\": [], \"user_permissions\": [], \"organization_users\": [{\"organization\": \"7c9e6679-7425-40de-944b-e07fc1f90ae7\", \"is_admin\": false, \"is_owner\": false}]}]"
+  },
+  {
+   "uuid": "2c979bfe-018e-4219-b963-76c86b7c0063",
+   "id": "loc1",
+   "name": "Sites (controller/location)",
+   "documentation": "Phase 2 sites. Matches OpenWISP controller/location shape. `organization` field enables tenant scoping. 3 ORG_A, 2 ORG_B.",
+   "value": "[{\"id\": \"s0000001-0000-0000-0000-000000000001\", \"name\": \"Acme HQ\", \"slug\": \"acme-hq\", \"address\": \"1 Business Park, Douala\", \"location_type\": \"outdoor\", \"is_mobile\": false, \"geometry\": null, \"organization\": \"3fa85f64-5717-4562-b3fc-2c963f66afa6\", \"created\": \"2024-03-01T08:00:00Z\", \"modified\": \"2024-03-01T08:00:00Z\"}, {\"id\": \"s0000002-0000-0000-0000-000000000002\", \"name\": \"Acme Branch East\", \"slug\": \"acme-branch-east\", \"address\": \"5 Eastern Ave, Yaound\\u00e9\", \"location_type\": \"indoor\", \"is_mobile\": false, \"geometry\": null, \"organization\": \"3fa85f64-5717-4562-b3fc-2c963f66afa6\", \"created\": \"2024-04-10T09:00:00Z\", \"modified\": \"2024-04-10T09:00:00Z\"}, {\"id\": \"s0000003-0000-0000-0000-000000000003\", \"name\": \"Acme Mobile Unit\", \"slug\": \"acme-mobile-unit\", \"address\": \"\", \"location_type\": \"outdoor\", \"is_mobile\": true, \"geometry\": null, \"organization\": \"3fa85f64-5717-4562-b3fc-2c963f66afa6\", \"created\": \"2024-05-20T11:00:00Z\", \"modified\": \"2024-05-20T11:00:00Z\"}, {\"id\": \"s0000004-0000-0000-0000-000000000004\", \"name\": \"TechWave Campus\", \"slug\": \"techwave-campus\", \"address\": \"12 Innovation Blvd, Lagos\", \"location_type\": \"indoor\", \"is_mobile\": false, \"geometry\": null, \"organization\": \"7c9e6679-7425-40de-944b-e07fc1f90ae7\", \"created\": \"2024-02-14T07:30:00Z\", \"modified\": \"2024-02-14T07:30:00Z\"}, {\"id\": \"s0000005-0000-0000-0000-000000000005\", \"name\": \"TechWave Satellite\", \"slug\": \"techwave-satellite\", \"address\": \"99 Link Road, Abuja\", \"location_type\": \"outdoor\", \"is_mobile\": false, \"geometry\": null, \"organization\": \"7c9e6679-7425-40de-944b-e07fc1f90ae7\", \"created\": \"2024-06-01T08:00:00Z\", \"modified\": \"2024-06-01T08:00:00Z\"}]"
+  },
+  {
+   "uuid": "cbfb5958-9689-41cd-8723-d3da6452691f",
+   "id": "dev1",
+   "name": "Devices (controller/device)",
+   "documentation": "Phase 3 devices. Matches OpenWISP controller/device shape. `organization` field enables tenant scoping. 4 ORG_A devices (2 managed, 2 pending), 2 ORG_B (1 managed, 1 pending).",
+   "value": "[{\"id\": \"d0000001-0000-0000-0000-000000000001\", \"name\": \"AP-HQ-01\", \"mac_address\": \"AA:BB:CC:11:00:01\", \"model\": \"Ubiquiti UAP-AC-Pro\", \"os\": \"OpenWRT 23.05\", \"status\": \"managed\", \"organization\": \"3fa85f64-5717-4562-b3fc-2c963f66afa6\", \"location\": \"s0000001-0000-0000-0000-000000000001\", \"created\": \"2024-03-10T09:00:00Z\", \"modified\": \"2024-03-10T09:00:00Z\"}, {\"id\": \"d0000002-0000-0000-0000-000000000002\", \"name\": \"AP-HQ-02\", \"mac_address\": \"AA:BB:CC:11:00:02\", \"model\": \"TP-Link EAP620\", \"os\": \"OpenWRT 23.05\", \"status\": \"pending\", \"organization\": \"3fa85f64-5717-4562-b3fc-2c963f66afa6\", \"location\": \"s0000001-0000-0000-0000-000000000001\", \"created\": \"2024-04-01T10:00:00Z\", \"modified\": \"2024-04-01T10:00:00Z\"}, {\"id\": \"d0000003-0000-0000-0000-000000000003\", \"name\": \"AP-BRANCH-01\", \"mac_address\": \"AA:BB:CC:22:00:01\", \"model\": \"MikroTik hAP ac3\", \"os\": \"OpenWRT 22.03\", \"status\": \"managed\", \"organization\": \"3fa85f64-5717-4562-b3fc-2c963f66afa6\", \"location\": \"s0000002-0000-0000-0000-000000000002\", \"created\": \"2024-04-15T11:00:00Z\", \"modified\": \"2024-04-15T11:00:00Z\"}, {\"id\": \"d0000004-0000-0000-0000-000000000004\", \"name\": \"AP-BRANCH-02\", \"mac_address\": \"AA:BB:CC:22:00:02\", \"model\": \"GL.iNet GL-MT3000\", \"os\": \"OpenWRT 23.05\", \"status\": \"pending\", \"organization\": \"3fa85f64-5717-4562-b3fc-2c963f66afa6\", \"location\": \"s0000002-0000-0000-0000-000000000002\", \"created\": \"2024-05-20T08:30:00Z\", \"modified\": \"2024-05-20T08:30:00Z\"}, {\"id\": \"d0000005-0000-0000-0000-000000000005\", \"name\": \"AP-TW-01\", \"mac_address\": \"BB:CC:DD:33:00:01\", \"model\": \"Ubiquiti UAP-AC-Lite\", \"os\": \"OpenWRT 23.05\", \"status\": \"managed\", \"organization\": \"7c9e6679-7425-40de-944b-e07fc1f90ae7\", \"location\": \"s0000004-0000-0000-0000-000000000004\", \"created\": \"2024-02-20T07:00:00Z\", \"modified\": \"2024-02-20T07:00:00Z\"}, {\"id\": \"d0000006-0000-0000-0000-000000000006\", \"name\": \"AP-TW-02\", \"mac_address\": \"BB:CC:DD:33:00:02\", \"model\": \"TP-Link EAP225\", \"os\": \"OpenWRT 22.03\", \"status\": \"pending\", \"organization\": \"7c9e6679-7425-40de-944b-e07fc1f90ae7\", \"location\": \"s0000004-0000-0000-0000-000000000004\", \"created\": \"2024-06-05T12:00:00Z\", \"modified\": \"2024-06-05T12:00:00Z\"}]"
+  },
+  {
+   "uuid": "f654c1b4-331b-46ca-90fb-a0201d539ced",
+   "id": "plan1",
+   "name": "Plans (FPU/PPU)",
+   "documentation": "Phase 4 plans. FPU = Fixed Price per Use (duration-based); PPU = Pay Per Use (data-volume-based). `organization` field enables tenant scoping. 4 ORG_A, 2 ORG_B.",
+   "value": "[{\"id\": \"p0000001-0000-0000-0000-000000000001\", \"name\": \"Basic Daily\", \"family\": \"FPU\", \"duration\": \"daily\", \"speed_cap\": 5, \"device_limit\": 1, \"price\": 500, \"currency\": \"XAF\", \"is_active\": true, \"organization\": \"3fa85f64-5717-4562-b3fc-2c963f66afa6\", \"created\": \"2024-01-10T09:00:00Z\", \"modified\": \"2024-01-10T09:00:00Z\"}, {\"id\": \"p0000002-0000-0000-0000-000000000002\", \"name\": \"Standard Weekly\", \"family\": \"FPU\", \"duration\": \"weekly\", \"speed_cap\": 10, \"device_limit\": 2, \"price\": 5000, \"currency\": \"XAF\", \"is_active\": true, \"organization\": \"3fa85f64-5717-4562-b3fc-2c963f66afa6\", \"created\": \"2024-01-10T09:00:00Z\", \"modified\": \"2024-01-10T09:00:00Z\"}, {\"id\": \"p0000003-0000-0000-0000-000000000003\", \"name\": \"Premium Monthly\", \"family\": \"FPU\", \"duration\": \"monthly\", \"speed_cap\": 20, \"device_limit\": 4, \"price\": 25000, \"currency\": \"XAF\", \"is_active\": false, \"organization\": \"3fa85f64-5717-4562-b3fc-2c963f66afa6\", \"created\": \"2024-01-15T09:00:00Z\", \"modified\": \"2024-01-15T09:00:00Z\"}, {\"id\": \"p0000004-0000-0000-0000-000000000004\", \"name\": \"Pay-Per-MB\", \"family\": \"PPU\", \"duration\": null, \"speed_cap\": 10, \"device_limit\": 1, \"price\": 2, \"currency\": \"XAF\", \"is_active\": true, \"organization\": \"3fa85f64-5717-4562-b3fc-2c963f66afa6\", \"created\": \"2024-02-01T09:00:00Z\", \"modified\": \"2024-02-01T09:00:00Z\"}, {\"id\": \"p0000005-0000-0000-0000-000000000005\", \"name\": \"TW Basic Daily\", \"family\": \"FPU\", \"duration\": \"daily\", \"speed_cap\": 5, \"device_limit\": 1, \"price\": 400, \"currency\": \"XAF\", \"is_active\": true, \"organization\": \"7c9e6679-7425-40de-944b-e07fc1f90ae7\", \"created\": \"2024-03-01T09:00:00Z\", \"modified\": \"2024-03-01T09:00:00Z\"}, {\"id\": \"p0000006-0000-0000-0000-000000000006\", \"name\": \"TW Data Bundle\", \"family\": \"PPU\", \"duration\": null, \"speed_cap\": 20, \"device_limit\": 2, \"price\": 1, \"currency\": \"XAF\", \"is_active\": true, \"organization\": \"7c9e6679-7425-40de-944b-e07fc1f90ae7\", \"created\": \"2024-03-01T09:00:00Z\", \"modified\": \"2024-03-01T09:00:00Z\"}]"
+  },
+  {
+   "uuid": "1b69c981-fc54-4d44-8257-7585b5c8f959",
+   "id": "pay1",
+   "name": "Payment Providers",
+   "documentation": "Phase 5 admin payment provider config. Each tenant has its own set of provider entries (MTN MoMo, Orange Money, Card). `enabled` flag controls what the captive portal can offer. 3 ORG_A entries, 3 ORG_B entries.",
+   "value": "[{\"id\": \"pp000001-0000-0000-0000-000000000001\", \"provider\": \"mtn-momo\", \"display_name\": \"MTN MoMo\", \"enabled\": true, \"config\": {\"merchant_id\": \"MTN_ACME_001\", \"api_key\": \"***\", \"environment\": \"sandbox\"}, \"organization\": \"3fa85f64-5717-4562-b3fc-2c963f66afa6\", \"created\": \"2024-01-10T09:00:00Z\", \"modified\": \"2024-01-10T09:00:00Z\"}, {\"id\": \"pp000002-0000-0000-0000-000000000002\", \"provider\": \"orange-money\", \"display_name\": \"Orange Money\", \"enabled\": true, \"config\": {\"merchant_id\": \"OM_ACME_001\", \"api_key\": \"***\", \"environment\": \"sandbox\"}, \"organization\": \"3fa85f64-5717-4562-b3fc-2c963f66afa6\", \"created\": \"2024-01-10T09:00:00Z\", \"modified\": \"2024-01-10T09:00:00Z\"}, {\"id\": \"pp000003-0000-0000-0000-000000000003\", \"provider\": \"card\", \"display_name\": \"Credit / Debit Card\", \"enabled\": false, \"config\": {\"gateway\": \"stripe\", \"publishable_key\": \"pk_test_***\"}, \"organization\": \"3fa85f64-5717-4562-b3fc-2c963f66afa6\", \"created\": \"2024-02-01T09:00:00Z\", \"modified\": \"2024-02-01T09:00:00Z\"}, {\"id\": \"pp000004-0000-0000-0000-000000000004\", \"provider\": \"mtn-momo\", \"display_name\": \"MTN MoMo\", \"enabled\": true, \"config\": {\"merchant_id\": \"MTN_TW_001\", \"api_key\": \"***\", \"environment\": \"production\"}, \"organization\": \"7c9e6679-7425-40de-944b-e07fc1f90ae7\", \"created\": \"2024-03-01T09:00:00Z\", \"modified\": \"2024-03-01T09:00:00Z\"}, {\"id\": \"pp000005-0000-0000-0000-000000000005\", \"provider\": \"orange-money\", \"display_name\": \"Orange Money\", \"enabled\": false, \"config\": {\"merchant_id\": \"\", \"api_key\": \"\", \"environment\": \"sandbox\"}, \"organization\": \"7c9e6679-7425-40de-944b-e07fc1f90ae7\", \"created\": \"2024-03-01T09:00:00Z\", \"modified\": \"2024-03-01T09:00:00Z\"}, {\"id\": \"pp000006-0000-0000-0000-000000000006\", \"provider\": \"card\", \"display_name\": \"Credit / Debit Card\", \"enabled\": false, \"config\": {\"gateway\": \"stripe\", \"publishable_key\": \"\"}, \"organization\": \"7c9e6679-7425-40de-944b-e07fc1f90ae7\", \"created\": \"2024-03-01T09:00:00Z\", \"modified\": \"2024-03-01T09:00:00Z\"}]"
+  },
+  {
+   "uuid": "4a5229d7-a38e-4f2f-a5bc-2fa446e1fae4",
+   "id": "ord1",
+   "name": "Orders (+ embedded payments)",
+   "documentation": "Phase 6 orders. Each order embeds its payment record. Admin views are read-only; the captive portal will POST here. 5 ORG_A orders (3 completed, 1 pending, 1 failed), 2 ORG_B (both completed).",
+   "value": "[{\"id\": \"o0000001-0000-0000-0000-000000000001\", \"reference\": \"ORD-2024-0001\", \"plan\": \"p0000001-0000-0000-0000-000000000001\", \"plan_name\": \"Basic Daily\", \"user_email\": \"guest1@example.com\", \"amount\": 500, \"currency\": \"XAF\", \"status\": \"completed\", \"payment\": {\"id\": \"pay-a001\", \"provider\": \"pp000001-0000-0000-0000-000000000001\", \"provider_name\": \"MTN MoMo\", \"transaction_id\": \"TXN-MTN-00001\", \"status\": \"success\", \"paid_at\": \"2024-05-01T10:15:00Z\"}, \"organization\": \"3fa85f64-5717-4562-b3fc-2c963f66afa6\", \"created\": \"2024-05-01T10:10:00Z\", \"modified\": \"2024-05-01T10:15:00Z\"}, {\"id\": \"o0000002-0000-0000-0000-000000000002\", \"reference\": \"ORD-2024-0002\", \"plan\": \"p0000002-0000-0000-0000-000000000002\", \"plan_name\": \"Standard Weekly\", \"user_email\": \"guest2@example.com\", \"amount\": 5000, \"currency\": \"XAF\", \"status\": \"completed\", \"payment\": {\"id\": \"pay-a002\", \"provider\": \"pp000002-0000-0000-0000-000000000002\", \"provider_name\": \"Orange Money\", \"transaction_id\": \"TXN-OM-00002\", \"status\": \"success\", \"paid_at\": \"2024-05-10T14:30:00Z\"}, \"organization\": \"3fa85f64-5717-4562-b3fc-2c963f66afa6\", \"created\": \"2024-05-10T14:25:00Z\", \"modified\": \"2024-05-10T14:30:00Z\"}, {\"id\": \"o0000003-0000-0000-0000-000000000003\", \"reference\": \"ORD-2024-0003\", \"plan\": \"p0000001-0000-0000-0000-000000000001\", \"plan_name\": \"Basic Daily\", \"user_email\": \"guest3@example.com\", \"amount\": 500, \"currency\": \"XAF\", \"status\": \"pending\", \"payment\": {\"id\": \"pay-a003\", \"provider\": \"pp000001-0000-0000-0000-000000000001\", \"provider_name\": \"MTN MoMo\", \"transaction_id\": null, \"status\": \"pending\", \"paid_at\": null}, \"organization\": \"3fa85f64-5717-4562-b3fc-2c963f66afa6\", \"created\": \"2024-06-01T09:05:00Z\", \"modified\": \"2024-06-01T09:05:00Z\"}, {\"id\": \"o0000004-0000-0000-0000-000000000004\", \"reference\": \"ORD-2024-0004\", \"plan\": \"p0000004-0000-0000-0000-000000000004\", \"plan_name\": \"Pay-Per-MB\", \"user_email\": \"guest4@example.com\", \"amount\": 240, \"currency\": \"XAF\", \"status\": \"completed\", \"payment\": {\"id\": \"pay-a004\", \"provider\": \"pp000001-0000-0000-0000-000000000001\", \"provider_name\": \"MTN MoMo\", \"transaction_id\": \"TXN-MTN-00004\", \"status\": \"success\", \"paid_at\": \"2024-06-15T16:00:00Z\"}, \"organization\": \"3fa85f64-5717-4562-b3fc-2c963f66afa6\", \"created\": \"2024-06-15T15:55:00Z\", \"modified\": \"2024-06-15T16:00:00Z\"}, {\"id\": \"o0000005-0000-0000-0000-000000000005\", \"reference\": \"ORD-2024-0005\", \"plan\": \"p0000001-0000-0000-0000-000000000001\", \"plan_name\": \"Basic Daily\", \"user_email\": \"guest5@example.com\", \"amount\": 500, \"currency\": \"XAF\", \"status\": \"failed\", \"payment\": {\"id\": \"pay-a005\", \"provider\": \"pp000002-0000-0000-0000-000000000002\", \"provider_name\": \"Orange Money\", \"transaction_id\": \"TXN-OM-00005\", \"status\": \"failed\", \"paid_at\": null}, \"organization\": \"3fa85f64-5717-4562-b3fc-2c963f66afa6\", \"created\": \"2024-06-20T11:00:00Z\", \"modified\": \"2024-06-20T11:02:00Z\"}, {\"id\": \"o0000006-0000-0000-0000-000000000006\", \"reference\": \"ORD-2024-0006\", \"plan\": \"p0000005-0000-0000-0000-000000000005\", \"plan_name\": \"TW Basic Daily\", \"user_email\": \"tw-guest1@example.com\", \"amount\": 400, \"currency\": \"XAF\", \"status\": \"completed\", \"payment\": {\"id\": \"pay-b001\", \"provider\": \"pp000004-0000-0000-0000-000000000004\", \"provider_name\": \"MTN MoMo\", \"transaction_id\": \"TXN-MTN-B0001\", \"status\": \"success\", \"paid_at\": \"2024-05-05T08:00:00Z\"}, \"organization\": \"7c9e6679-7425-40de-944b-e07fc1f90ae7\", \"created\": \"2024-05-05T07:55:00Z\", \"modified\": \"2024-05-05T08:00:00Z\"}, {\"id\": \"o0000007-0000-0000-0000-000000000007\", \"reference\": \"ORD-2024-0007\", \"plan\": \"p0000006-0000-0000-0000-000000000006\", \"plan_name\": \"TW Data Bundle\", \"user_email\": \"tw-guest2@example.com\", \"amount\": 180, \"currency\": \"XAF\", \"status\": \"completed\", \"payment\": {\"id\": \"pay-b002\", \"provider\": \"pp000004-0000-0000-0000-000000000004\", \"provider_name\": \"MTN MoMo\", \"transaction_id\": \"TXN-MTN-B0002\", \"status\": \"success\", \"paid_at\": \"2024-06-10T13:20:00Z\"}, \"organization\": \"7c9e6679-7425-40de-944b-e07fc1f90ae7\", \"created\": \"2024-06-10T13:15:00Z\", \"modified\": \"2024-06-10T13:20:00Z\"}]"
+  }
+ ],
+ "callbacks": []
+}

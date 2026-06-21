@@ -1,0 +1,22 @@
+services:
+  openwisp-mock:
+    image: mockoon/cli:latest
+    command: ["--data", "/data", "--port", "4011", "--log-transaction"]
+    ports:
+      - "4011:4011"
+    volumes:
+      - ./openwisp-mock.json:/data:ro
+    restart: unless-stopped
+    networks:
+      - prism-network
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://localhost:4011/api/v1/users/group || exit 1"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+      start_period: 5s
+
+networks:
+  prism-network:
+    external: true
+    name: openwisp-prism-server_prism-network
